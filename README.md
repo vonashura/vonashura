@@ -1,7 +1,7 @@
 <!-- Banner (se adapta a modo claro / oscuro) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
   <img alt="Fernando Viedma — Full Stack Web Developer · Ciberseguridad" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
