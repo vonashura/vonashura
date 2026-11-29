@@ -1,71 +1,137 @@
-# Hola, soy Fernando Viedma 👋
+<!-- Banner (se adapta a modo claro / oscuro) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Fernando Viedma — Full Stack Web Developer · Ciberseguridad" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-![Visitas](https://komarev.com/ghpvc/?username=vonashura&label=Visitas&color=0e75b6&style=flat)
-
-### 🚀 Sobre mí
-
-**Desarrollador Web Full Stack** con formación en **Ciberseguridad**, Sistemas y Redes. Construyo aplicaciones web de principio a fin —diseño, backend, base de datos y despliegue— cuidando la seguridad desde el primer commit.
-
-🟢 **En búsqueda activa de empleo** como desarrollador web (Full Stack / Backend) o en puestos IT con foco en seguridad. Zona Barcelona / Vallès o remoto.
-
-- 🌍 Portfolio: [fviedma.dev](https://www.fviedma.dev/)
-- 🎓 **Curso de Especialización en Ciberseguridad** (finalizado, 2026)
-- 🎓 **CFGS en Desarrollo de Aplicaciones Web (DAW)**
-- 🎓 **CFGM en Sistemas Microinformáticos y Redes (SMR)**
-- 💼 Experiencia en desarrollo web (WordPress, PrestaShop) y soporte IT
+<p align="center">
+  <a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/Portfolio-fviedma.dev-0d1117?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/fviedma/"><img src="https://img.shields.io/badge/LinkedIn-fviedma-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Barcelona-Vallès%20·%20Remoto-161b22?style=flat-square&logo=googlemaps&logoColor=3fb950" alt="Ubicación">
+  <img src="https://img.shields.io/badge/Disponible-para%20nuevos%20proyectos-238636?style=flat-square" alt="Disponibilidad">
+</p>
 
 ---
 
-## 🧩 Proyectos destacados
+### Sobre mí
 
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [**MomoGuard**](https://momoguard.es) | Bot de Discord con panel web: bienvenidas, verificación/seguridad de usuarios y avisos de directos | Node.js · Next.js · Vercel |
-| [**CiberChurros**](https://ciberchurros.com) | Plataforma de reconocimiento de red desde el navegador con agente local en Python, análisis con IA e informes PDF | Laravel 12 · Alpine.js · Tailwind · Python |
-| [**Portfolio**](https://www.fviedma.dev/) | Web personal con editor de contenido propio | Laravel 12 · Tailwind v4 · SQLite |
-| [**StayIn**](https://github.com/vonashura/stayin) | Sistema de gestión hotelera: reservas, habitaciones y servicios | Laravel · PHP · MySQL |
-| [**DealCash**](https://github.com/vonashura/dealcash) | Plataforma de subastas online con pujas en tiempo real | PHP · MySQL |
-| [**La Víbria**](https://github.com/vonashura/lavibria) | Rediseño web de un espacio juvenil de Terrassa | Astro · Tailwind · WordPress · AWS |
+Desarrollador web **Full Stack** con formación en **ciberseguridad, sistemas y redes**. Construyo aplicaciones completas —diseño, backend, base de datos y despliegue— tratando la seguridad como un requisito desde el primer commit, no como un parche al final.
 
----
+Me interesa especialmente el backend con **Laravel** y **Node.js**, las herramientas que automatizan tareas reales y todo lo que cruza desarrollo con seguridad.
 
-## 🛠️ Tecnologías
+<table>
+  <tr>
+    <td valign="top" width="50%">
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Astro](https://img.shields.io/badge/Astro-0C1222?style=for-the-badge&logo=astro&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**Formación**
+- Curso de Especialización en **Ciberseguridad** · 2026
+- CFGS **Desarrollo de Aplicaciones Web** (DAW)
+- CFGM **Sistemas Microinformáticos y Redes** (SMR)
 
-**Backend**
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+</td>
+    <td valign="top" width="50%">
 
-**Bases de datos**
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+**Experiencia**
+- Desarrollo y mantenimiento web: **WordPress**, **PrestaShop**
+- Proyectos independientes full stack desde 2023
+- Soporte IT y administración de sistemas
 
-**Sistemas, seguridad y herramientas**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+</td>
+  </tr>
+</table>
 
 ---
 
-### 🤝 Contacto
+### Proyectos destacados
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fviedma/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.fviedma.dev/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://momoguard.es">MomoGuard</a></h4>
+      <p>Bot de Discord con panel web propio: bienvenidas, verificación y seguridad de usuarios, y avisos de directos.</p>
+      <img src="https://skillicons.dev/icons?i=nodejs,nextjs,vercel&perline=8" height="32" alt="Node.js, Next.js, Vercel">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://ciberchurros.com">CiberChurros</a></h4>
+      <p>Reconocimiento de red desde el navegador con agente local en Python, análisis asistido por IA e informes en PDF.</p>
+      <img src="https://skillicons.dev/icons?i=laravel,tailwind,python&perline=8" height="32" alt="Laravel, Tailwind, Python">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.fviedma.dev/">Portfolio · fviedma.dev</a></h4>
+      <p>Web personal con editor de contenido propio para gestionar proyectos y secciones sin tocar código.</p>
+      <img src="https://skillicons.dev/icons?i=laravel,tailwind,sqlite&perline=8" height="32" alt="Laravel, Tailwind, SQLite">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/vonashura/stayin">StayIn</a></h4>
+      <p>Sistema de gestión hotelera: reservas, habitaciones y servicios con panel de administración.</p>
+      <img src="https://skillicons.dev/icons?i=laravel,php,mysql&perline=8" height="32" alt="Laravel, PHP, MySQL">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/vonashura/dealcash">DealCash</a></h4>
+      <p>Plataforma de subastas online con pujas en tiempo real.</p>
+      <img src="https://skillicons.dev/icons?i=php,mysql,js&perline=8" height="32" alt="PHP, MySQL, JavaScript">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/vonashura/lavibria">La Víbria</a></h4>
+      <p>Rediseño web de un espacio juvenil de Terrassa, con CMS headless y despliegue en la nube.</p>
+      <img src="https://skillicons.dev/icons?i=astro,tailwind,wordpress,aws&perline=8" height="32" alt="Astro, Tailwind, WordPress, AWS">
+    </td>
+  </tr>
+</table>
+
+---
+
+### Stack
+
+<table>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,astro,tailwind" alt="Frontend"></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,php,nodejs,python" alt="Backend"></td>
+  </tr>
+  <tr>
+    <td><b>Datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" alt="Bases de datos"></td>
+  </tr>
+  <tr>
+    <td><b>Sistemas y seguridad</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,docker,kali,git,github,wordpress,figma" alt="Sistemas y herramientas"></td>
+  </tr>
+</table>
+
+---
+
+### Actividad en GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vonashura&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&hide_rank=true&count_private=true&locale=es">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=vonashura&show_icons=true&hide_border=true&title_color=1a7f37&icon_color=1a7f37&hide_rank=true&count_private=true&locale=es" alt="Estadísticas de GitHub">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vonashura&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&langs_count=8&locale=es">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vonashura&layout=compact&hide_border=true&title_color=1a7f37&langs_count=8&locale=es" alt="Lenguajes más usados">
+  </picture>
+</p>
+
+<!-- Serpiente de contribuciones: se genera con .github/workflows/snake.yml (rama "output") -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vonashura/vonashura/output/github-snake-dark.svg">
+    <img alt="Contribuciones" src="https://raw.githubusercontent.com/vonashura/vonashura/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub>¿Tienes un proyecto o una oferta? Escríbeme por <a href="https://www.linkedin.com/in/fviedma/">LinkedIn</a> o desde <a href="https://www.fviedma.dev/">fviedma.dev</a>.</sub>
+</p>
