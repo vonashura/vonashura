@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Fernando Viedma</title>
+  <desc id="bannerDesc">Full Stack Web Developer · Ciberseguridad</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#30363d"/>
+    </pattern>
+    <linearGradient id="accentFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sideGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect width="1200" height="260" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1200" height="260" fill="#0d1117"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#dots)" opacity="0.55"/>
+    <rect x="720" width="480" height="260" fill="url(#sideGlow)"/>
+
+    <g fill="none" stroke="#30363d" stroke-width="1.25" opacity="0.9">
+      <path d="M28 28h18M28 28v18"/>
+      <path d="M1172 28h-18M1172 28v18"/>
+      <path d="M28 232h18M28 232v-18"/>
+      <path d="M1172 232h-18M1172 232v-18"/>
+    </g>
+
+    <text x="64" y="78" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16" font-weight="600">$ whoami</text>
+    <text x="64" y="132" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700">Fernando Viedma</text>
+    <text x="64" y="170" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="500">Full Stack Web Developer · Ciberseguridad</text>
+    <rect x="64" y="188" width="148" height="3" rx="1.5" fill="url(#accentFade)"/>
+
+    <g transform="translate(64 210)">
+      <rect width="86" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="43" y="18" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">Laravel</text>
+      <rect x="94" width="86" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="137" y="18" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">Node.js</text>
+      <rect x="188" width="108" height="26" rx="6" fill="#161b22" stroke="#3fb950"/>
+      <text x="242" y="18" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">secure-by-default</text>
+    </g>
+
+    <g transform="translate(748 36)">
+      <rect width="400" height="188" rx="12" fill="#161b22" stroke="#30363d"/>
+      <path d="M0 12a12 12 0 0 1 12-12h376a12 12 0 0 1 12 12v22H0z" fill="#0d1117"/>
+      <line x1="0" y1="34" x2="400" y2="34" stroke="#30363d"/>
+      <circle cx="18" cy="17" r="5" fill="#30363d"/>
+      <circle cx="34" cy="17" r="5" fill="#30363d"/>
+      <circle cx="50" cy="17" r="5" fill="#3fb950"/>
+      <text x="200" y="21" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="12">nando@fviedma: ~</text>
+
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="13">
+        <text x="18" y="60">
+          <tspan fill="#3fb950">nando@fviedma</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#c9d1d9">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#f0f6fc">whoami</tspan>
+        </text>
+        <text x="18" y="82" fill="#8b949e">fernando viedma · full stack</text>
+        <text x="18" y="110">
+          <tspan fill="#3fb950">nando@fviedma</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#c9d1d9">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#f0f6fc">check --secure</tspan>
+        </text>
+        <text x="18" y="132">
+          <tspan fill="#3fb950">ok</tspan><tspan fill="#8b949e">  https   headers   auth</tspan>
+        </text>
+        <text x="18" y="160">
+          <tspan fill="#3fb950">nando@fviedma</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#c9d1d9">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#3fb950">▍</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="none" stroke="#30363d"/>
+</svg>
