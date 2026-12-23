@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/Portfolio-3fb8fa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/fviedma/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Barcelona%20%C2%B7%20Remoto-10b981?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Barcelona · Remoto">
 </p>
@@ -47,13 +47,13 @@ Desarrollador **Full Stack** con formación en **ciberseguridad**. Construyo apl
     <td width="50%" valign="top">
       <h4><a href="https://momoguard.es">MomoGuard</a></h4>
       <p>Plataforma y bot multi-servidor para Discord con alertas de Twitch/Kick/TikTok, tickets y suscripciones Premium.</p>
-      <p><a href="https://momoguard.es"><img src="https://img.shields.io/badge/momoguard.es-5865F2?style=flat-square&logo=discord&logoColor=white" alt="momoguard.es"></a></p>
+      <p><a href="https://momoguard.es"><img src="https://img.shields.io/badge/momoguard.es-f5b942?style=flat-square&logo=discord&logoColor=black" alt="momoguard.es"></a></p>
       <p><code>TypeScript · Next.js · Node.js · discord.js · Prisma · PostgreSQL · Redis · Docker</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://ciberchurros.com">CiberChurros</a></h4>
       <p>Reconocimiento de red desde el navegador con agente local en Python, análisis asistido por IA e informes en PDF.</p>
-      <p><a href="https://ciberchurros.com"><img src="https://img.shields.io/badge/ciberchurros.com-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="ciberchurros.com"></a></p>
+      <p><a href="https://ciberchurros.com"><img src="https://img.shields.io/badge/ciberchurros.com-00ff88?style=flat-square&logo=googlechrome&logoColor=black" alt="ciberchurros.com"></a></p>
       <p><code>Laravel · Tailwind CSS · Python</code></p>
     </td>
   </tr>
@@ -61,13 +61,13 @@ Desarrollador **Full Stack** con formación en **ciberseguridad**. Construyo apl
     <td width="50%" valign="top">
       <h4><a href="https://es-estafa.com">es-estafa.com</a></h4>
       <p>Plataforma de verificación y concienciación contra estafas online enfocada en seguridad y protección al usuario.</p>
-      <p><a href="https://es-estafa.com"><img src="https://img.shields.io/badge/es--estafa.com-EF4444?style=flat-square&logo=googlechrome&logoColor=white" alt="es-estafa.com"></a></p>
+      <p><a href="https://es-estafa.com"><img src="https://img.shields.io/badge/es--estafa.com-154c8c?style=flat-square&logo=googlechrome&logoColor=white" alt="es-estafa.com"></a></p>
       <p><code>PHP · Laravel · Blade · Tailwind CSS · MySQL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://www.fviedma.dev/">Portfolio · fviedma.dev</a></h4>
       <p>Web personal con proyectos, stack y contacto, desplegada en contenedor.</p>
-      <p><a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/fviedma.dev-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="fviedma.dev"></a></p>
+      <p><a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/fviedma.dev-3fb8fa?style=flat-square&logo=googlechrome&logoColor=white" alt="fviedma.dev"></a></p>
       <p><code>Next.js 15 · TypeScript · Tailwind CSS · Docker</code></p>
     </td>
   </tr>
