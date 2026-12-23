@@ -170,18 +170,6 @@ Desarrollador **Full Stack** con formación en **ciberseguridad**. Construyo apl
 
 ---
 
-### Actividad
-
-<!-- Serpiente de contribuciones: se genera con .github/workflows/snake.yml (rama "output") -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vonashura/vonashura/output/github-snake-dark.svg">
-    <img alt="Contribuciones" src="https://raw.githubusercontent.com/vonashura/vonashura/output/github-snake.svg" width="100%">
-  </picture>
-</p>
-
----
-
 <p align="center">
   <sub><a href="https://www.linkedin.com/in/fviedma/">LinkedIn</a> · <a href="https://www.fviedma.dev/">fviedma.dev</a></sub>
 </p>
