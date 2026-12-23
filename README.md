@@ -6,19 +6,16 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/Portfolio-fviedma.dev-0d1117?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/fviedma/"><img src="https://img.shields.io/badge/LinkedIn-fviedma-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Barcelona-Vallès%20·%20Remoto-161b22?style=flat-square&logo=googlemaps&logoColor=3fb950" alt="Ubicación">
-  <img src="https://img.shields.io/badge/Disponible-para%20nuevos%20proyectos-238636?style=flat-square" alt="Disponibilidad">
+  <a href="https://www.fviedma.dev/"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/fviedma/"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Barcelona%20%C2%B7%20Remoto-18181b?style=flat-square&logo=googlemaps&logoColor=white" alt="Barcelona · Remoto">
 </p>
 
 ---
 
 ### Sobre mí
 
-Desarrollador web **Full Stack** con formación en **ciberseguridad, sistemas y redes**. Construyo aplicaciones completas —diseño, backend, base de datos y despliegue— tratando la seguridad como un requisito desde el primer commit, no como un parche al final.
-
-Me interesa especialmente el backend con **Laravel** y **Node.js**, las herramientas que automatizan tareas reales y todo lo que cruza desarrollo con seguridad.
+Desarrollador **Full Stack** con formación en **ciberseguridad**. Construyo aplicaciones web en producción, del diseño al despliegue. Trabajo la automatización y la seguridad desde el diseño.
 
 <table>
   <tr>
@@ -49,124 +46,127 @@ Me interesa especialmente el backend con **Laravel** y **Node.js**, las herramie
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://momoguard.es">MomoGuard</a></h4>
-      <p>Bot de Discord multiservidor con panel web: embeds, bienvenidas, verificación, alertas de directo (Twitch, Kick y TikTok), tickets y planes Premium.</p>
-      <img src="https://skillicons.dev/icons?i=nodejs,ts,nextjs,discord,prisma,postgres,redis,docker&perline=8" height="32" alt="Node.js, TypeScript, Next.js, discord.js, Prisma, PostgreSQL, Redis, Docker">
+      <p>Plataforma y bot multi-servidor para Discord con alertas de Twitch/Kick/TikTok, tickets y suscripciones Premium.</p>
+      <p><code>TypeScript · Next.js · Node.js · discord.js · Prisma · PostgreSQL · Redis · Docker</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://ciberchurros.com">CiberChurros</a></h4>
       <p>Reconocimiento de red desde el navegador con agente local en Python, análisis asistido por IA e informes en PDF.</p>
-      <img src="https://skillicons.dev/icons?i=laravel,tailwind,python&perline=8" height="32" alt="Laravel, Tailwind, Python">
+      <p><code>Laravel · Tailwind CSS · Python</code></p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://es-estafa.com">es-estafa.com</a></h4>
+      <p>Plataforma de verificación y concienciación contra estafas online enfocada en seguridad y protección al usuario.</p>
+      <p><code>PHP · Laravel · Blade · Tailwind CSS · MySQL</code></p>
+    </td>
     <td width="50%" valign="top">
       <h4><a href="https://www.fviedma.dev/">Portfolio · fviedma.dev</a></h4>
-      <p>Web personal con modo claro/oscuro, versión ES/EN, animaciones y formulario de contacto.</p>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,docker&perline=8" height="32" alt="Next.js, TypeScript, Tailwind, Docker">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/vonashura/stayin">StayIn</a></h4>
-      <p>Sistema de gestión hotelera: reservas, habitaciones y servicios con panel de administración.</p>
-      <img src="https://skillicons.dev/icons?i=laravel,vue,mysql,docker,vitest&perline=8" height="32" alt="Laravel, Vue, MySQL/MariaDB, Docker, Vitest">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/vonashura/dealcash">DealCash</a></h4>
-      <p>Plataforma de subastas online con pujas en tiempo real.</p>
-      <img src="https://skillicons.dev/icons?i=php,mysql,js&perline=8" height="32" alt="PHP, MySQL/MariaDB, JavaScript">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/vonashura/lavibria">La Víbria</a></h4>
-      <p>Rediseño web de un espacio juvenil de Terrassa, con CMS headless y despliegue en la nube.</p>
-      <img src="https://skillicons.dev/icons?i=astro,tailwind,wordpress,nginx,vercel&perline=8" height="32" alt="Astro, Tailwind, WordPress, Nginx, Vercel">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/vonashura/fitness-app">Fitness Tracker</a></h4>
-      <p>App de rutinas, ejercicios y dieta con asistente de IA (Gemini), API en Express y PostgreSQL en Docker.</p>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,express,postgres,docker&perline=8" height="32" alt="Next.js, TypeScript, Tailwind, Express, PostgreSQL, Docker">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/vonashura/text-to-speech">Text to Speech</a></h4>
-      <p>App Laravel + Inertia/Vue con login social, pagos (Cashier), colas (Horizon) y tiempo real (Reverb).</p>
-      <img src="https://skillicons.dev/icons?i=laravel,vue,tailwind,vite&perline=8" height="32" alt="Laravel, Vue, Tailwind, Vite">
+      <p>Web personal con proyectos, stack y contacto, desplegada en contenedor.</p>
+      <p><code>Next.js 15 · TypeScript · Tailwind CSS · Docker</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### Stack y herramientas
-
-<sub>Lo que uso de verdad en mis proyectos y repositorios, agrupado por área.</sub>
+### Lenguajes y stack
 
 <table>
   <tr>
+    <td><b>Lenguajes</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=white" alt="PHP">
+    <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+    <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/SQL-18181b?style=flat-square" alt="SQL">
+    <img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+    <img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css&logoColor=white" alt="CSS3">
+    <img src="https://img.shields.io/badge/SCSS-18181b?style=flat-square&logo=sass&logoColor=white" alt="SCSS">
+    <img src="https://img.shields.io/badge/Blade-18181b?style=flat-square&logo=laravel&logoColor=white" alt="Blade">
+    <img src="https://img.shields.io/badge/Bash-18181b?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+    <img src="https://img.shields.io/badge/PowerShell-18181b?style=flat-square" alt="PowerShell">
+    </td>
+  </tr>
+  <tr>
     <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,astro,tailwind,sass,vite" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Astro, Tailwind, Sass, Vite"><br>
-    <sub>shadcn/ui · Radix UI · Framer Motion · Zustand · TanStack Query · React Hook Form + Zod · next-intl · Inertia.js · Livewire · Alpine.js · Vue Router · PWA</sub></td>
+    <td>
+    <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+    <img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white" alt="React">
+    <img src="https://img.shields.io/badge/Vue.js-18181b?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
+    <img src="https://img.shields.io/badge/Astro-18181b?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+    <img src="https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+    <img src="https://img.shields.io/badge/Livewire-18181b?style=flat-square&logo=livewire&logoColor=white" alt="Livewire">
+    <img src="https://img.shields.io/badge/Framer%20Motion-18181b?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+    <img src="https://img.shields.io/badge/Zustand-18181b?style=flat-square" alt="Zustand">
+    <img src="https://img.shields.io/badge/TanStack%20Query-18181b?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack Query">
+    <img src="https://img.shields.io/badge/PWA-18181b?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
+    </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,python" alt="Laravel, PHP, Node.js, Express, Python"><br>
-    <sub>Laravel (Sanctum · Fortify · Breeze · Socialite · Cashier · Horizon · Reverb) · Express · Socket.IO / WebSockets · discord.js · NextAuth · JWT · WordPress headless</sub></td>
+    <td><b>Backend & APIs</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+    <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+    <img src="https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=white" alt="Express">
+    <img src="https://img.shields.io/badge/Fortify-18181b?style=flat-square&logo=laravel&logoColor=white" alt="Fortify">
+    <img src="https://img.shields.io/badge/NextAuth-18181b?style=flat-square" alt="NextAuth">
+    <img src="https://img.shields.io/badge/discord.js-18181b?style=flat-square&logo=discorddotjs&logoColor=white" alt="discord.js">
+    <img src="https://img.shields.io/badge/Socket.IO-18181b?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
+    <img src="https://img.shields.io/badge/Stripe-18181b?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
+    <img src="https://img.shields.io/badge/Resend-18181b?style=flat-square&logo=resend&logoColor=white" alt="Resend">
+    </td>
   </tr>
   <tr>
-    <td><b>Datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,prisma,supabase" alt="PostgreSQL, MySQL / MariaDB, SQLite, Redis, Prisma, Supabase"><br>
-    <sub>MariaDB · Neon · Turso/libSQL · Upstash Redis / Vercel KV · Vercel Blob · Adminer · phpMyAdmin</sub></td>
+    <td><b>Datos & Storage</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+    <img src="https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+    <img src="https://img.shields.io/badge/Redis-18181b?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+    <img src="https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+    <img src="https://img.shields.io/badge/Turso-18181b?style=flat-square&logo=turso&logoColor=white" alt="Turso">
+    <img src="https://img.shields.io/badge/Upstash-18181b?style=flat-square&logo=upstash&logoColor=white" alt="Upstash">
+    <img src="https://img.shields.io/badge/Vercel%20Blob-18181b?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Blob">
+    </td>
   </tr>
   <tr>
-    <td><b>IA y automatización</b></td>
-    <td><img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-    <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
-    <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
-    <img src="https://img.shields.io/badge/v0-000000?style=flat-square&logo=v0&logoColor=white" alt="v0">
-    <img src="https://img.shields.io/badge/Discord%20API-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord API">
-    <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></td>
+    <td><b>Infra & DevOps</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+    <img src="https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+    <img src="https://img.shields.io/badge/Caddy-18181b?style=flat-square&logo=caddy&logoColor=white" alt="Caddy">
+    <img src="https://img.shields.io/badge/FrankenPHP-18181b?style=flat-square&logo=php&logoColor=white" alt="FrankenPHP">
+    <img src="https://img.shields.io/badge/Nginx-18181b?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
+    <img src="https://img.shields.io/badge/Cloudflare-18181b?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+    <img src="https://img.shields.io/badge/Railway-18181b?style=flat-square&logo=railway&logoColor=white" alt="Railway">
+    <img src="https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+    <img src="https://img.shields.io/badge/Turborepo-18181b?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo">
+    <img src="https://img.shields.io/badge/pnpm-18181b?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm">
+    </td>
   </tr>
   <tr>
-    <td><b>Infra, despliegue y cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,linux,debian,nginx,aws,vercel,cloudflare" alt="Docker, Linux, Debian, Nginx, AWS, Vercel, Cloudflare"><br>
-    <sub>Docker Compose · Caddy · FrankenPHP · VPS propio · Railway · Turborepo + pnpm · PM2 · AWS EC2 · Vagrant</sub></td>
-  </tr>
-  <tr>
-    <td><b>Calidad y testing</b></td>
-    <td><img src="https://skillicons.dev/icons?i=vitest" alt="Vitest">
-    <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
-    <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" alt="Cypress">
-    <img src="https://img.shields.io/badge/Pest-F28D1A?style=flat-square" alt="Pest">
-    <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit">
-    <img src="https://img.shields.io/badge/Larastan-PHPStan-4F5B93?style=flat-square" alt="Larastan">
-    <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint">
-    <img src="https://img.shields.io/badge/Prettier-1A2B34?style=flat-square&logo=prettier&logoColor=F7B93E" alt="Prettier">
-    <img src="https://img.shields.io/badge/Laravel%20Pint-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Pint">
-    <img src="https://img.shields.io/badge/Husky-git%20hooks-42b883?style=flat-square" alt="Husky"></td>
-  </tr>
-  <tr>
-    <td><b>Seguridad, sistemas y herramientas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kali,git,github,wordpress,figma,vscode,idea" alt="Kali, Git, GitHub, WordPress, Figma, VS Code, IntelliJ/PhpStorm"><br>
-    <sub>2FA (TOTP) · Argon2 / bcrypt · Helmet · rate limiting · Stripe · Resend · PrestaShop · Composer · npm / pnpm</sub></td>
+    <td><b>Seguridad, Testing & IA</b></td>
+    <td>
+    <img src="https://img.shields.io/badge/2FA%20TOTP-18181b?style=flat-square" alt="2FA TOTP">
+    <img src="https://img.shields.io/badge/Argon2-18181b?style=flat-square" alt="Argon2">
+    <img src="https://img.shields.io/badge/Helmet-18181b?style=flat-square" alt="Helmet">
+    <img src="https://img.shields.io/badge/Rate%20Limiting-18181b?style=flat-square" alt="Rate Limiting">
+    <img src="https://img.shields.io/badge/Playwright-18181b?style=flat-square" alt="Playwright">
+    <img src="https://img.shields.io/badge/Pest-18181b?style=flat-square" alt="Pest">
+    <img src="https://img.shields.io/badge/Larastan-18181b?style=flat-square" alt="Larastan">
+    <img src="https://img.shields.io/badge/OpenAI-18181b?style=flat-square" alt="OpenAI">
+    <img src="https://img.shields.io/badge/LangChain-18181b?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+    <img src="https://img.shields.io/badge/Claude%20Code-18181b?style=flat-square&logo=claudecode&logoColor=white" alt="Claude Code">
+    </td>
   </tr>
 </table>
 
 ---
 
-### Actividad en GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vonashura&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&hide_rank=true&count_private=true&locale=es">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=vonashura&show_icons=true&hide_border=true&title_color=1a7f37&icon_color=1a7f37&hide_rank=true&count_private=true&locale=es" alt="Estadísticas de GitHub">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vonashura&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&langs_count=8&locale=es">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vonashura&layout=compact&hide_border=true&title_color=1a7f37&langs_count=8&locale=es" alt="Lenguajes más usados">
-  </picture>
-</p>
+### Actividad
 
 <!-- Serpiente de contribuciones: se genera con .github/workflows/snake.yml (rama "output") -->
 <p align="center">
@@ -179,5 +179,5 @@ Me interesa especialmente el backend con **Laravel** y **Node.js**, las herramie
 ---
 
 <p align="center">
-  <sub>¿Tienes un proyecto o una oferta? Escríbeme por <a href="https://www.linkedin.com/in/fviedma/">LinkedIn</a> o desde <a href="https://www.fviedma.dev/">fviedma.dev</a>.</sub>
+  <sub><a href="https://www.linkedin.com/in/fviedma/">LinkedIn</a> · <a href="https://www.fviedma.dev/">fviedma.dev</a></sub>
 </p>
